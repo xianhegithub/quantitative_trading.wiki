@@ -1,1 +1,3 @@
-Welcome to the quantitative_trading wiki!
+Welcome to the quantitative trading blog!
+Here is the latest update:
+
