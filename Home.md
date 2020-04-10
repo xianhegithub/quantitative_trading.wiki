@@ -4,7 +4,7 @@
 [042020-Algorithmic trading system home office - the preliminary thoughts](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts)\
 [042020-Setting up QuantRocket with Docker](https://github.com/xianhegithub/quantitative_trading/wiki/Setting-up-QuantRocket-with-Docker)\
 [042020-Trading fundamentals](https://github.com/xianhegithub/quantitative_trading/wiki/Trading-fundamentals)
-
+[042020-Notes on Algorithm and High Frequency Trading: Chapter I](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Algorithm-and-High-Frequency-Trading:-Chapter-I)
 ## Here are some interesting quant blogs:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
