@@ -8,5 +8,6 @@
 ## Here are some interesting quant blogs:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
-[The Algo Engineer](http://www.thealgoengineer.com/)
+[The Algo Engineer](http://www.thealgoengineer.com/)\
+[IBKR Quant](https://www.tradersinsight.news/category/ibkr-quant-news/)
 
