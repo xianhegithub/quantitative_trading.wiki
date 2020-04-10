@@ -10,21 +10,22 @@ The Ask price is higher than the bid price because market maker can buy stocks f
 “BHAL”-Bid High; Ask Low will be executed first.
 
 ## Limit Order Book
-Electric Exchange basic: LOB + matching algorithm.\
-LO will be added to the LOB according to the price and time priority.
+1. Electric Exchange basic: LOB + matching algorithm.
+2. LO will be added to the LOB according to the price and time priority.
 
 ## Execution of the Market Order (MO)
 Assume sell order comes in:
 
-Check the best bid overall venues in all exchanges.
-Execute the order according to the volume of the best bid.
-If there is volume left, find the next best bid among all venue in all exchanges. –> (order protection rules to ensure MOs get the best possible execution.)
-Sell MO will consume the buy LO to lower the depth of the buy LO aka hit the bid.
+1. Check the best bid overall venues in all exchanges.
+2. Execute the order according to the volume of the best bid.
+3. If there is volume left, find the next best bid among all venue in all exchanges. –> (order protection rules to ensure MOs get the best possible execution.)
+
+Sell MO will consume the buy LO to lower the depth of the buy LO aka hit the bid.\
 Buy MO will consume the sell LO to reduce the depth of the sell LO aka lift the offer, lift the price.
 
 ## Tick Size in LOB
-US: for stock price > $1, tick is $0.01\
-EU: different exchange might have different ticks: € 0.001 to €0.05
+1. US: for stock price > $1, tick is $0.01
+2. EU: different exchange might have different ticks: € 0.001 to €0.05
 
 ## Price of the Asset
 Midprice is used to proxy for the true underlying price of the asset.\
