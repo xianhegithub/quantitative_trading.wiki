@@ -1,0 +1,1 @@
+I am tempted to use this as our quantitative blog
