@@ -8,5 +8,6 @@
 ## Blogroll:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
-[IBKR Quant](https://www.tradersinsight.news/category/ibkr-quant-news/)
+[IBKR Quant](https://www.tradersinsight.news/category/ibkr-quant-news/)\
+[TradingMarkets](https://tradingmarkets.com/)
 
