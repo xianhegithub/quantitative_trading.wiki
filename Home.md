@@ -1,6 +1,7 @@
 # Welcome to the quantitative trading blog!
-## Issues to be addressed before you start working
+## Issues to be addressed:
 1. We need to come up with a name to apply for joint accounts in the future. Write down your suggestions.
+Three Sigma
   
 ## Here are the blogs in chronological order:
 [09042020-Algorithmic trading system home office - the preliminary thoughts](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts)\
