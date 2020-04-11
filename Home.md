@@ -4,7 +4,9 @@
 [09042020-Algorithmic trading system home office - the preliminary thoughts](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts)\
 [09042020-Setting up QuantRocket with Docker](https://github.com/xianhegithub/quantitative_trading/wiki/Setting-up-QuantRocket-with-Docker)\
 [09042020-Trading fundamentals](https://github.com/xianhegithub/quantitative_trading/wiki/Trading-fundamentals)\
-[10042020-Notes on Algorithm and High Frequency Trading: Chapter I](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Algorithm-and-High-Frequency-Trading:-Chapter-I)
+[10042020-Notes on Algorithm and High Frequency Trading: Chapter I](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Algorithm-and-High-Frequency-Trading:-Chapter-I)\
+[11042020-Install Docker in Mainland China (Ubuntu 16.04 LTS)](https://github.com/xianhegithub/quantitative_trading/wiki/Install-Docker-in-Mainland-China-(Ubuntu-16.04-LTS))\
+[11042020-Notes on Algorithm and High Frequency Trading: Chapter II](https://github.com/xianhegithub/quantitative_trading/wiki/Notes:-Algorithm-and-High-Frequency-Trading:-Chapter-II)
 ## Blogroll:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
