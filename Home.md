@@ -10,5 +10,6 @@
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
 [IBKR Quant](https://www.tradersinsight.news/category/ibkr-quant-news/)\
 [TradingMarkets](https://tradingmarkets.com/)\
-[Seeking Alpha](https://seekingalpha.com/)
+[Seeking Alpha](https://seekingalpha.com/)\
+[E.P. Chan](http://epchan.blogspot.com/)
 
