@@ -13,3 +13,7 @@
 [Seeking Alpha](https://seekingalpha.com/)\
 [E.P. Chan](http://epchan.blogspot.com/)
 
+## Forum
+[Wealth-Lab](https://www.wealth-lab.com/)\
+[Elite Trader](https://www.elitetrader.com/et/)
+
