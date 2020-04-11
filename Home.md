@@ -1,6 +1,6 @@
 # Welcome to the quantitative trading blog!
 ## Issues to be addressed:
-1. We need to come up with a name to apply for joint accounts in the future. Write down your suggestions.
+1. We need to come up with a name to apply for joint accounts in the future. Write down your suggestions.\
 Three Sigma
   
 ## Here are the blogs in chronological order:
