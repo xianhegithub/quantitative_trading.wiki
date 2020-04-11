@@ -5,11 +5,10 @@ Ask: I want to sell stocks, I will ask for the lowest price to attract the buyer
 The Ask price is higher than the bid price because market maker can buy stocks from a person that selling at a higher price and then sell the stocks with a lower price to the person who will buy. This price difference is called the spread. If the price is the same, no one willing to do this stock exchange because the market maker is not going to earn anything.
 
 ## Easy-to-remember phrase
-“The best sell price the ask; The best buy price, the bid”\
-_#1 The above sentence has confused the shit out of me._\
-_#1 Here is what I took from the other tutorial._\
-_#1 *Bid price - the price you'll receive as a seller._\
-_#1 *Ask price - the price you'll pay as a buyer._
+“The best sell price --> the best ask; The best buy price --> the best bid”\
+**Or**\
+_*Bid price - the price you'll receive as a seller._\
+_*Ask price - the price you'll pay as a buyer._
 
 “Ask price is higher than the bid price”\
 “BHAL”-Bid High; Ask Low will be executed first.
@@ -38,4 +37,4 @@ Micro-price as a more subtle proxy for the asset’s transaction cost-free price
 ![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20Microprice%7D_t%20%3D%20%5Cfrac%7BV_t%5Eb%7D%7BV_t%5Eb%2BV_t%5Ea%7D%20P_t%5Ea%20%2B%20%5Cfrac%7BV_t%5Ea%7D%7BV_t%5Eb%2BV_t%5Ea%7D%20P_t%5Eb)
 
 ## Issue list:
-- [ ] #1
+- [x] #1
