@@ -1,8 +1,9 @@
-# The sources.list
+## The sources.list
+`echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf > /dev/null`\
 `sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak`\
 `sudo gedit /etc/apt/sources.list`
 
-# Modify the sources.list with:
+## Modify the sources.list with:
 `# deb cdrom:[Ubuntu 16.04 LTS _Xenial Xerus_ - Release amd64 (20160420.1)]/ xenial main restricted`\
 `deb-src http://archive.ubuntu.com/ubuntu xenial main restricted`\
 `#Added by software-properties`\
@@ -27,11 +28,21 @@
 `deb http://mirrors.aliyun.com/ubuntu/ xenial-security universe`\
 `deb http://mirrors.aliyun.com/ubuntu/ xenial-security multiverse`\
 `deb [arch=amd64] http://mirrors.aliyun.com/docker-ce/linux/ubuntu xenial stable`\
-`# deb-src [arch=amd64] http://mirrors.aliyun.com/docker-ce/linux/ubuntu xenial stable`
+`# deb-src [arch=amd64] http://mirrors.aliyun.com/docker-ce/linux/ubuntu xenial stable`\
 
-# Image source of Docker in China
+## Save the sources.list and run:
+`curl -fsSL http://mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo apt-key add -`\
+`sudo apt-get update`\
+`sudo apt-get install docker-ce`
+
+The docker community edition will be installed.
+
+## Image source of Docker in China
 `sudo gedit /etc/docker/deamon.json`\
 Add the following to the deamon.json:\
 `{`\
   `"registry-mirrors": ["https://registry.docker-cn.com"]`\
 `}`
+
+Then in the terminal try out the following:\
+`sudo docker run hello-world`
