@@ -8,6 +8,5 @@
 ## Blogroll:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
-[The Algo Engineer](http://www.thealgoengineer.com/)\
 [IBKR Quant](https://www.tradersinsight.news/category/ibkr-quant-news/)
 
