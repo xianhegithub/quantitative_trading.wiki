@@ -1,4 +1,4 @@
 This is just a short reading note on the book Quantitative Trading. The book is a general introduction on the whole business of **retail** algorithmic trading, i.e., when the trading team has only one or several people, managing a small amount of money, for example in the order of $100,000. The book covers trading strategies, trading infrastructure (backtest and execution platform) and risk management. 
 
-In this note, I'll highlight important concepts that we should all know and write down the page number.
+In this note, I'll highlight important concepts that we should all know and write down the corresponding page number in the book.
 
