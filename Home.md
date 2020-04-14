@@ -10,7 +10,7 @@ Three Sigma
 [10042020-Notes on Algorithm and High Frequency Trading: Chapter I](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Algorithm-and-High-Frequency-Trading:-Chapter-I)\
 [11042020-Install Docker in Mainland China (Ubuntu 16.04 LTS)](https://github.com/xianhegithub/quantitative_trading/wiki/Install-Docker-in-Mainland-China-(Ubuntu-16.04-LTS))\
 [11042020-Notes on Algorithm and High Frequency Trading: Chapter II](https://github.com/xianhegithub/quantitative_trading/wiki/Notes:-Algorithm-and-High-Frequency-Trading:-Chapter-II)\
-[14042020-Notes on Quantitative Trading - Ernest Chan](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Quantitative-Trading---Ernest-Chan)
+[14042020-Notes on Quantitative Trading - Ernest Chan](https://github.com/xianhegithub/quantitative_trading/wiki/Notes-on-Quantitative-Trading-from-Ernest-Chan)
 ## Blogroll:
 [Quantivity](https://quantivity.wordpress.com/)\
 [QuantStrat TradeR](https://quantstrattrader.wordpress.com/)\
