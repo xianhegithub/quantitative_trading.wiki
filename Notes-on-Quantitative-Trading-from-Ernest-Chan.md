@@ -8,6 +8,9 @@ Academics and trading blogs on page 10. Trading blogs are of particularly high v
 ### Evaluate them
 ![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20Information~Ratio%7D%20%3D%20%5Cfrac%7B%5Crm%20Average~of~Excess~Return%7D%7B%5Crm%20Standard~Deviation~of~Excess~Returns%7D%2C)\
 As the information ratio (Sharpe ratio) is probably the most important metric, I copied two examples from Wikipedia to better explain it.
-#### Example 1\
+#### Example 1
+Suppose that you currently are invested in a portfolio with an expected return of 12% and a volatility of 10%. The risk-free rate of interest is 5%. What is the Sharpe ratio?
+
+The Sharpe ratio is: ![img](http://latex.codecogs.com/svg.latex?%5Cfrac%7B0.12-0.05%7D%7B0.1%7D%3D0.7)
 Maximum drawdown
 Maximum drawdown duration
