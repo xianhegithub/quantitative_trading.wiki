@@ -21,5 +21,7 @@ Date | Asset Return | S&P 500 total return | Excess Return
 7/13/2012 | 0.0010000 | 0.0017234 | -0.0007234
 7/20/2012 | 0.0050000 | 0.0046110 | 0.0003890
 
+We assume that the asset is something like a large-cap U.S. equity fund which would logically be benchmarked against the S&P 500. The mean of the excess returns is -0.0001642 and the (sample) standard deviation is 0.0005562248, so the Sharpe ratio is -0.0001642/0.0005562248, or -0.2951444.
+
 Maximum drawdown
 Maximum drawdown duration
