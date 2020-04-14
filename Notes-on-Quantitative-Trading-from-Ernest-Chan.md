@@ -3,9 +3,9 @@ This is just a short reading note on the book Quantitative Trading. The book is 
 In this note, I'll highlight important concepts that we should all know and write down the corresponding page number in the book.
 
 ## Trading strategies
-### where to find them
+### Where to find them
 Academics and trading blogs on page 10. Trading blogs are of particularly high value to the author. It also facilitates communication with other traders. We should reconsider starting a blog.
-### evaluate them
-Sharpe ratio
+### Evaluate them
+Information ratio
 Maximum drawdown
 Maximum drawdown duration
