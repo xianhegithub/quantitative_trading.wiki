@@ -32,6 +32,6 @@ transaction cost, data-snooping bias (overfitting), and survivorship bias (page 
 I have sketched the trading infrastructure in [another blog](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts).
 
 ## 3. Risk management
-This chapter is how to calculate optimal capital allocation and leverage using the **Kelly formula**. Apart from the core trading strategy, this is probably the most important problem of algorithmic trading.\
-This should be on page 96. Note that the optimal capital allocation and leverage should be updated after every trading period.
+This chapter is about how to calculate optimal capital allocation and leverage using the **Kelly formula**. Apart from the core trading strategy, this is probably the most important aspect of algorithmic trading.\
+The Kelly formula for stocks is explained on page 96. Note that the optimal capital allocation and leverage should be updated after every trading period. We should probably search for a modern version of the Kelly formula since the book was written 10 years ago.
 
