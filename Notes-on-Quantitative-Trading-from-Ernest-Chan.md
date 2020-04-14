@@ -7,7 +7,7 @@ In this note, I'll highlight important concepts that we should all know and writ
 Academics and trading blogs on page 10. Trading blogs are of particularly high value to the author. It also facilitates communication with other traders. We should reconsider starting a blog.
 ### Evaluate them
 ![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20Information~Ratio%7D%20%3D%20%5Cfrac%7B%5Crm%20Average~of~Excess~Return%7D%7B%5Crm%20Standard~Deviation~of~Excess~Returns%7D%2C)\
-As the information ratio (Sharpe ratio) is probably the most important metric, I copied two examples from Wikipedia to better explain it.
+As the information ratio (Sharpe ratio) is probably the most important metric, I copied two examples from [Wikipedia](https://en.wikipedia.org/wiki/Sharpe_ratio) to better explain it.
 #### Example 1
 Suppose that you currently are invested in a portfolio with an expected return of 12% and a volatility of 10%. The risk-free rate of interest is 5%. What is the Sharpe ratio?
 
