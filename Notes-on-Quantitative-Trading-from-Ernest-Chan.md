@@ -29,7 +29,7 @@ Maximum drawdown and Maximum drawdown duration are the other two important metri
 transaction cost, data-snooping bias (overfitting), and survivorship bias (page 24).
 
 ## 2. Trading infrastructure
-The book's chapter on trading infrastructure is a bit outdated. I have sketched the trading infrastructure in [another blog](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts).
+The book's chapters on trading infrastructure are a bit outdated. I have sketched the trading infrastructure in [another blog](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts).
 
 ## 3. Risk management
 This chapter is about how to calculate optimal capital allocation and leverage using the **Kelly formula**. Apart from the core trading strategy, this is probably the most important aspect of algorithmic trading.\
