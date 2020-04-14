@@ -11,14 +11,15 @@ As the information ratio (Sharpe ratio) is probably the most important metric, I
 #### Example 1
 Suppose that you currently are invested in a portfolio with an expected return of 12% and a volatility of 10%. The risk-free rate of interest is 5%. What is the Sharpe ratio?
 
-The Sharpe ratio is: ![img](http://latex.codecogs.com/svg.latex?%5Cfrac%7B0.12-0.05%7D%7B0.1%7D%3D0.7)
+The Sharpe ratio is:![img](http://latex.codecogs.com/svg.latex?%5Cfrac%7B0.12-0.05%7D%7B0.1%7D%3D0.7)
 #### Example 2
 For an example of calculating the more commonly used _ex-post_ Sharpe ratio - which uses _realized_ rather than _expected_ returns - based on the contemporary definition, consider the following table of weekly returns.
 
-First Header | Second Header
------------- | -------------
-Content cell 1 | Content cell 2
-Content column 1 | Content column 2
+Date | Asset Return | S&P 500 total return | Excess Return
+------------ | ------------- | ------------- | -------------
+7/6/2012 | -0.0050000 | -0.0048419 | -0.0001581
+7/13/2012 | 0.0010000 | 0.0017234 | -0.0007234
+7/20/2012 | 0.0050000 | 0.0046110 | 0.0003890
 
 Maximum drawdown
 Maximum drawdown duration
