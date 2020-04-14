@@ -25,5 +25,5 @@ We assume that the asset is something like a large-cap U.S. equity fund which wo
 
 Maximum drawdown and Maximum drawdown duration are the other two important metrics to evaluate a trading strategy. They are better explained using graphs, see page 20.
 
-### Potential pitfall
+### Potential pitfalls
 transaction cost and data-snooping bias (overfitting)
