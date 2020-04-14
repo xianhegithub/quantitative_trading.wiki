@@ -6,6 +6,6 @@ In this note, I'll highlight important concepts that we should all know and writ
 ### Where to find them
 Academics and trading blogs on page 10. Trading blogs are of particularly high value to the author. It also facilitates communication with other traders. We should reconsider starting a blog.
 ### Evaluate them
-![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20information%20ratio%7D%20%3D%20%5Cfrac%7B%5Crm%20Average%20of%20Excess%20Return%7D%7B%5Crm%20Standard%20Deviation%20of%20Excess%20Returns%7D)
+![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20Information~Ratio%7D%20%3D%20%5Cfrac%7B%5Crm%20Average~of~Excess~Return%7D%7B%5Crm%20Standard~Deviation~of~Excess~Returns%7D)
 Maximum drawdown
 Maximum drawdown duration
