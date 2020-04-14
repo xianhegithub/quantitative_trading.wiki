@@ -2,10 +2,10 @@ This is just a short reading note on the book Quantitative Trading. The book is 
 
 In this note, I'll highlight important concepts that we should all know and write down the corresponding page number in the book.
 
-## Trading strategies
-### Where to find them
+## 1. Trading strategies
+### 1.1 Where to find them
 Academics and trading blogs on page 10. Trading blogs are of particularly high value to the author. It also facilitates communication with other traders. We should reconsider starting a blog.
-### Evaluate them
+### 1.2 Evaluate them
 ![img](http://latex.codecogs.com/svg.latex?%7B%5Crm%20Information~Ratio%7D%20%3D%20%5Cfrac%7B%5Crm%20Average~of~Excess~Return%7D%7B%5Crm%20Standard~Deviation~of~Excess~Returns%7D%2C)\
 As the information ratio (Sharpe ratio) is probably the most important metric, I copied two examples from [Wikipedia](https://en.wikipedia.org/wiki/Sharpe_ratio) to better explain it.
 #### Example 1
@@ -25,5 +25,5 @@ We assume that the asset is something like a large-cap U.S. equity fund which wo
 
 Maximum drawdown and Maximum drawdown duration are the other two important metrics to evaluate a trading strategy. They are better explained using graphs, see page 20.
 
-### Potential pitfalls
+### 1.3 Potential pitfalls
 transaction cost and data-snooping bias (overfitting)
