@@ -29,4 +29,6 @@ Maximum drawdown and Maximum drawdown duration are the other two important metri
 transaction cost, data-snooping bias (overfitting), and survivorship bias (page 24).
 
 ## 2. Trading infrastructure
-I have sketched the trading infrastructure in [another blog](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts)
+I have sketched the trading infrastructure in [another blog](https://github.com/xianhegithub/quantitative_trading/wiki/Algorithmic-trading-system-home-office--the-preliminary-thoughts).
+
+## 3. Risk management
